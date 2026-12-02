@@ -37,7 +37,7 @@ solutions:
       - local
       - development
       - macos
-    stars: 31700
+    stars: 31900
   - name: crc (openshift 4 on a desktop)
     category: Desktop
     url: https://github.com/crc-org/crc
@@ -141,7 +141,7 @@ solutions:
     open_source: true
     based_on:
       - kubeadm
-    stars: 15600
+    stars: 15700
     references:
       - title: Kubernetes - 50 solutions pour les postes de développement et les clusters de production
         language: fr
@@ -205,7 +205,7 @@ solutions:
       - local
       - development
       - macos
-    stars: 22400
+    stars: 22500
   - name: microk8s
     category: Desktop
     url: https://github.com/canonical/microk8s
@@ -242,7 +242,7 @@ solutions:
     open_source: true
     based_on:
       - kubeadm
-    stars: 32200
+    stars: 32300
     references:
       - title: Kubernetes - 50 solutions pour les postes de développement et les clusters de production
         language: fr
@@ -454,7 +454,7 @@ solutions:
     tags:
       - automation
       - infrastructure-as-code
-    stars: 12200
+    stars: 12300
     production_ready: true
   - name: Cybozu Kubernetes Engine (CKE)
     category: InfraAsCode
@@ -531,7 +531,7 @@ solutions:
     tags:
       - automation
       - infrastructure-as-code
-    stars: 4300
+    stars: 4500
     production_ready: true
   - name: Kubespray
     category: InfraAsCode
@@ -567,7 +567,7 @@ solutions:
     tags:
       - automation
       - infrastructure-as-code
-    stars: 18800
+    stars: 18900
     production_ready: true
   - name: MKube
     category: InfraAsCode
@@ -608,7 +608,7 @@ solutions:
       - automation
       - infrastructure-as-code
     production_ready: true
-    stars: 30900
+    stars: 31100
   - name: Pulumi
     category: InfraAsCode
     url: https://github.com/pulumi/pulumi
@@ -634,7 +634,7 @@ solutions:
     tags:
       - automation
       - infrastructure-as-code
-    stars: 25900
+    stars: 26000
     production_ready: true
   - name: Puppet
     category: InfraAsCode
@@ -680,7 +680,7 @@ solutions:
       - automation
       - infrastructure-as-code
     production_ready: true
-    stars: 50200
+    stars: 50400
   - name: typhoon
     category: InfraAsCode
     url: https://github.com/poseidon/typhoon
@@ -729,7 +729,7 @@ solutions:
     tags:
       - multi-tenancy
       - virtualization
-    stars: 920
+    stars: 930
   - name: vcluster
     category: KubernetesInKubernetes
     url: https://github.com/loft-sh/vcluster
@@ -781,7 +781,7 @@ solutions:
       - immutable
       - bare-metal
       - declarative
-    stars: 58
+    stars: 64
   - name: Corium
     category: KubernetesOS
     url: https://github.com/Corium-OS/Corium
@@ -796,7 +796,7 @@ solutions:
       - immutable
       - bare-metal
       - gitops
-    stars: 13
+    stars: 15
   - name: elemental (ex k3os)
     category: KubernetesOS
     url: https://github.com/rancher/elemental
@@ -823,7 +823,7 @@ solutions:
       - immutable
       - production
       - declarative
-    stars: 380
+    stars: 390
   - name: Kairos Linux
     category: KubernetesOS
     url: https://github.com/kairos-io/kairos
@@ -937,7 +937,7 @@ solutions:
       - production
       - lightweight
     production_ready: true
-    stars: 11500
+    stars: 11600
   - name: Vates Kube OS
     category: KubernetesOS
     url: https://github.com/vatesfr/vates-kube-os
@@ -1451,7 +1451,7 @@ solutions:
       - multi-cluster
       - enterprise
       - multi-tenancy
-    stars: 550
+    stars: 560
   - name: k0rdent
     category: ManagementPlatform
     url: https://github.com/k0rdent/kcm
@@ -1787,7 +1787,7 @@ solutions:
     tags:
       - learning
       - educational
-    stars: 2
+    stars: 11
   - name: The hard way (Kelsey hightower)
     category: Other
     url: https://github.com/kelseyhightower/kubernetes-the-hard-way
@@ -1798,7 +1798,7 @@ solutions:
     tags:
       - learning
       - educational
-    stars: 50700
+    stars: 50900
   - name: The hard way w/ Terraform (AWS)
     category: Other
     url: https://github.com/escarti/kubernetes-the-hard-way-tf-aws
@@ -1936,7 +1936,7 @@ solutions:
       - self-hosted
       - virtualization
     production_ready: true
-    stars: 5200
+    stars: 5300
   - name: Hepto
     category: Selfhosted
     url: https://forge.tedomum.net/acides/hepto
@@ -2024,7 +2024,7 @@ solutions:
       - lightweight
       - edge
     production_ready: true
-    stars: 34400
+    stars: 34600
   - name: k3sup
     category: Selfhosted
     url: https://github.com/alexellis/k3sup
@@ -2138,7 +2138,7 @@ solutions:
       - self-hosted
       - declarative
     production_ready: true
-    stars: 129100
+    stars: 129500
   - name: Kubean
     category: Selfhosted
     url: https://github.com/kubean-io/kubean
@@ -2338,7 +2338,7 @@ solutions:
       - self-hosted
       - production
     production_ready: true
-    stars: 2100
+    stars: 2200
   - name: OneKE
     category: Selfhosted
     url: https://github.com/OpenNebula/one-apps
@@ -2424,7 +2424,7 @@ solutions:
       - self-hosted
       - multi-tenancy
       - virtualization
-    stars: 130
+    stars: 170
   - name: talhelper
     category: Selfhosted
     url: https://github.com/budimanjojo/talhelper
@@ -2497,7 +2497,7 @@ solutions:
       - self-hosted
       - automation
       - gitops
-    stars: 40
+    stars: 41
   - name: tarook
     category: Selfhosted
     url: https://gitlab.com/alasca.cloud/tarook/tarook
@@ -2524,4 +2524,4 @@ solutions:
       - self-hosted
       - automation
     production_ready: true
-    stars: 210
+    stars: 230
