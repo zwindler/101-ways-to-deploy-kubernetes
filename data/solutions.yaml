@@ -1,4 +1,20 @@
 solutions:
+  - name: apple container
+    category: Desktop
+    url: https://github.com/apple/container
+    icon_url: https://avatars.githubusercontent.com/u/10639145?s=200&v=4
+    icon_background_color: light
+    publisher: Apple
+    description: Tool for creating and running Linux containers using lightweight VMs on Apple Silicon, with built-in Kubernetes cluster support via 'container cluster'
+    license: Apache 2.0
+    open_source: true
+    based_on:
+      - Virtualization.framework
+    tags:
+      - local
+      - development
+      - macos
+    stars: 52200
   - name: canonical kubernetes (snap)
     category: Desktop
     url: https://github.com/canonical/k8s-snap
@@ -156,6 +172,21 @@ solutions:
       - local
       - development
       - container-based
+  - name: kiri
+    category: Desktop
+    url: https://github.com/libracoder/kiri
+    icon_url: https://avatars.githubusercontent.com/u/32944039?s=200&v=4
+    publisher: libracoder
+    description: Small, fast container runtime for macOS, Windows and Linux with one-command Kubernetes cluster (kiri k8s start)
+    license: MIT
+    open_source: true
+    based_on:
+      - k3s
+    tags:
+      - local
+      - development
+      - lightweight
+    stars: 1400
   - name: kubefire
     category: Desktop
     url: https://github.com/innobead/kubefire
