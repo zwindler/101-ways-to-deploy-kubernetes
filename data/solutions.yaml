@@ -1814,6 +1814,25 @@ solutions:
     tags:
       - learning
       - educational
+  - name: kubewasm
+    category: Other
+    url: https://github.com/k5njm/kubewasm
+    icon_url: https://avatars.githubusercontent.com/u/2506116?s=200&v=4
+    publisher: k5njm
+    description: Browser-native Kubernetes and KWOK simulator running on Linux in WebAssembly
+    license: MIT
+    open_source: true
+    based_on:
+      - KwoK
+    references:
+      - title: kubewasm - Multi-VM Kubernetes + KWOK simulator in WebAssembly
+        language: en
+        url: https://github.com/k5njm/kubewasm
+        type: documentation
+    tags:
+      - learning
+      - educational
+    stars: 4
   - name: KwoK
     category: Other
     url: https://github.com/kubernetes-sigs/kwok
@@ -1877,7 +1896,6 @@ solutions:
     open_source: true
     based_on:
       - k3s
-      - tabc
     references:
       - title: tabernetes - a Kubernetes cluster whose nodes are browser tabs
         language: en
@@ -1890,8 +1908,6 @@ solutions:
     tags:
       - learning
       - educational
-      - wasm
-      - experimental
     stars: 370
   - name: The hard way (Kelsey hightower)
     category: Other
@@ -2020,6 +2036,23 @@ solutions:
       - self-hosted
       - production
     stars: 2100
+  - name: gr8s
+    category: Selfhosted
+    url: https://github.com/atgreen/gr8s
+    icon_url: https://avatars.githubusercontent.com/u/89993?s=200&v=4
+    publisher: Anthony Green
+    description: Experimental Kubernetes implementation in Common Lisp with an eBPF dataplane
+    license: Apache 2.0
+    open_source: true
+    references:
+      - title: gr8s Documentation
+        language: en
+        url: https://github.com/atgreen/gr8s/blob/main/docs/index.md
+        type: documentation
+    tags:
+      - self-hosted
+      - high-availability
+    stars: 12
   - name: Harvester
     category: Selfhosted
     url: https://github.com/harvester/harvester
