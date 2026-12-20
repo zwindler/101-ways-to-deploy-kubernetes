@@ -2543,6 +2543,24 @@ solutions:
       - secure
     production_ready: true
     stars: 2400
+  - name: Rusternetes
+    category: Selfhosted
+    url: https://github.com/calfonso/rusternetes
+    icon_url: https://avatars.githubusercontent.com/u/13747?s=200&v=4
+    publisher: Chris Alfonso
+    description: Ground-up Kubernetes reimplementation in Rust with a built-in web console
+    license: Apache 2.0
+    open_source: true
+    references:
+      - title: Rusternetes Documentation
+        language: en
+        url: https://calfonso.github.io/rusternetes/
+        type: documentation
+    tags:
+      - self-hosted
+      - high-availability
+      - gui
+    stars: 846
   - name: SIGHUP
     category: Selfhosted
     url: https://github.com/sighupio/distribution
