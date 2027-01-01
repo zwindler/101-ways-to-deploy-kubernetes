@@ -16,7 +16,7 @@ solutions:
       - local
       - development
       - macos
-    stars: 52200
+    stars: 52900
   - name: canonical kubernetes (snap)
     category: Desktop
     url: https://github.com/canonical/k8s-snap
@@ -55,7 +55,7 @@ solutions:
       - local
       - development
       - macos
-    stars: 31900
+    stars: 32200
   - name: crc (openshift 4 on a desktop)
     category: Desktop
     url: https://github.com/crc-org/crc
@@ -135,7 +135,7 @@ solutions:
     open_source: true
     based_on:
       - k3s
-    stars: 6600
+    stars: 6700
     references:
       - title: Kubernetes - 50 solutions pour les postes de développement et les clusters de production
         language: fr
@@ -188,7 +188,7 @@ solutions:
       - local
       - development
       - lightweight
-    stars: 1400
+    stars: 20000
   - name: kubefire
     category: Desktop
     url: https://github.com/innobead/kubefire
@@ -238,7 +238,7 @@ solutions:
       - local
       - development
       - macos
-    stars: 22500
+    stars: 22800
   - name: microk8s
     category: Desktop
     url: https://github.com/canonical/microk8s
@@ -385,7 +385,7 @@ solutions:
       - development
       - container-based
       - gui
-    stars: 8200
+    stars: 8300
   - name: Rancher Desktop
     category: Desktop
     url: https://github.com/rancher-sandbox/rancher-desktop
@@ -407,7 +407,7 @@ solutions:
       - local
       - development
       - gui
-    stars: 7400
+    stars: 7500
   - name: vind
     category: Desktop
     url: https://github.com/loft-sh/vind
@@ -528,7 +528,7 @@ solutions:
     tags:
       - automation
       - infrastructure-as-code
-    stars: 3900
+    stars: 4000
   - name: Kubeasz (Chinese documentation only)
     category: InfraAsCode
     url: https://github.com/easzlab/kubeasz
@@ -643,7 +643,7 @@ solutions:
       - automation
       - infrastructure-as-code
     production_ready: true
-    stars: 31100
+    stars: 31400
   - name: Pulumi
     category: InfraAsCode
     url: https://github.com/pulumi/pulumi
@@ -669,7 +669,7 @@ solutions:
     tags:
       - automation
       - infrastructure-as-code
-    stars: 26000
+    stars: 26100
     production_ready: true
   - name: Puppet
     category: InfraAsCode
@@ -715,7 +715,7 @@ solutions:
       - automation
       - infrastructure-as-code
     production_ready: true
-    stars: 50400
+    stars: 50700
   - name: typhoon
     category: InfraAsCode
     url: https://github.com/poseidon/typhoon
@@ -764,7 +764,7 @@ solutions:
     tags:
       - multi-tenancy
       - virtualization
-    stars: 930
+    stars: 940
   - name: vcluster
     category: KubernetesInKubernetes
     url: https://github.com/loft-sh/vcluster
@@ -794,7 +794,7 @@ solutions:
     tags:
       - multi-tenancy
       - lightweight
-    stars: 11400
+    stars: 11500
     production_ready: true
   - name: Bluefin Server
     category: KubernetesOS
@@ -818,7 +818,7 @@ solutions:
       - immutable
       - bare-metal
       - declarative
-    stars: 64
+    stars: 75
   - name: Corium
     category: KubernetesOS
     url: https://github.com/Corium-OS/Corium
@@ -835,7 +835,7 @@ solutions:
       - immutable
       - bare-metal
       - gitops
-    stars: 15
+    stars: 20
   - name: elemental (ex k3os)
     category: KubernetesOS
     url: https://github.com/rancher/elemental
@@ -882,7 +882,7 @@ solutions:
       - immutable
       - lightweight
       - secure
-    stars: 260
+    stars: 320
   - name: Kairos Linux
     category: KubernetesOS
     url: https://github.com/kairos-io/kairos
@@ -999,7 +999,7 @@ solutions:
       - production
       - lightweight
     production_ready: true
-    stars: 11600
+    stars: 11800
   - name: Vates Kube OS
     category: KubernetesOS
     url: https://github.com/vatesfr/vates-kube-os
@@ -1746,7 +1746,7 @@ solutions:
       - enterprise
       - gui
     production_ready: true
-    stars: 26100
+    stars: 26500
   - name: Tanzu Kubernetes Grid
     category: ManagementPlatform
     url: https://techdocs.broadcom.com/us/en/vmware-tanzu/standalone-components/tanzu-kubernetes-grid/2-5/tkg/index.html
@@ -1849,7 +1849,7 @@ solutions:
     tags:
       - learning
       - educational
-    stars: 3200
+    stars: 3300
   - name: Play with k8s (play with docker)
     category: Other
     url: https://github.com/play-with-docker/play-with-kubernetes.github.io
@@ -1908,7 +1908,7 @@ solutions:
     tags:
       - learning
       - educational
-    stars: 370
+    stars: 400
   - name: The hard way (Kelsey hightower)
     category: Other
     url: https://github.com/kelseyhightower/kubernetes-the-hard-way
@@ -1919,7 +1919,7 @@ solutions:
     tags:
       - learning
       - educational
-    stars: 50900
+    stars: 51100
   - name: The hard way w/ Terraform (AWS)
     category: Other
     url: https://github.com/escarti/kubernetes-the-hard-way-tf-aws
@@ -1950,7 +1950,7 @@ solutions:
     tags:
       - learning
       - educational
-    stars: 95
+    stars: 96
   - name: Using binaries (manually)
     category: Other
     url: https://github.com/kubernetes/kubernetes
@@ -2052,7 +2052,7 @@ solutions:
     tags:
       - self-hosted
       - high-availability
-    stars: 12
+    stars: 13
   - name: Harvester
     category: Selfhosted
     url: https://github.com/harvester/harvester
@@ -2120,7 +2120,7 @@ solutions:
       - self-hosted
       - lightweight
     production_ready: true
-    stars: 6600
+    stars: 6700
   - name: k0smotron
     category: Selfhosted
     url: https://github.com/k0sproject/k0smotron
@@ -2141,7 +2141,7 @@ solutions:
     tags:
       - self-hosted
       - multi-cluster
-    stars: 760
+    stars: 770
   - name: k3s
     category: Selfhosted
     url: https://github.com/k3s-io/k3s
@@ -2165,7 +2165,7 @@ solutions:
       - lightweight
       - edge
     production_ready: true
-    stars: 34600
+    stars: 34900
   - name: k3sup
     category: Selfhosted
     url: https://github.com/alexellis/k3sup
@@ -2279,7 +2279,7 @@ solutions:
       - self-hosted
       - declarative
     production_ready: true
-    stars: 129500
+    stars: 128100
   - name: Kubean
     category: Selfhosted
     url: https://github.com/kubean-io/kubean
@@ -2394,7 +2394,7 @@ solutions:
     tags:
       - self-hosted
       - edge
-    stars: 620
+    stars: 650
   - name: Kurl
     category: Selfhosted
     url: https://github.com/replicatedhq/kurl
@@ -2560,7 +2560,7 @@ solutions:
       - self-hosted
       - high-availability
       - gui
-    stars: 846
+    stars: 860
   - name: SIGHUP
     category: Selfhosted
     url: https://github.com/sighupio/distribution
@@ -2633,7 +2633,7 @@ solutions:
       - self-hosted
       - automation
       - proxmox
-    stars: 23
+    stars: 24
   - name: talos-bootstrap
     category: Selfhosted
     url: https://github.com/cozystack/talos-bootstrap
@@ -2662,7 +2662,7 @@ solutions:
       - self-hosted
       - automation
       - gitops
-    stars: 41
+    stars: 43
   - name: tarook
     category: Selfhosted
     url: https://gitlab.com/alasca.cloud/tarook/tarook
@@ -2691,4 +2691,4 @@ solutions:
       - self-hosted
       - automation
     production_ready: true
-    stars: 230
+    stars: 260
